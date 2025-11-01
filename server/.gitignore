@@ -1,0 +1,13 @@
+# Node modules
+/node_modules/
+
+
+
+# dotenv environment variables file
+.env
+
+# npm package-lock file
+package-lock.json
+**/firebaseServiceKey.json
+
+
